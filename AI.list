@@ -58,3 +58,5 @@ DOMAIN-KEYWORD,generativelanguage
 # OpenRouter
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-KEYWORD,openrouter
+
+DOMAIN-SUFFIX,flowdown-model.vercel.app
