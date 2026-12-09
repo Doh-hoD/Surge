@@ -1,0 +1,41 @@
+# Apple Intelligence / Siri / Spotlight
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+
+# Apple TV+ & Apple News+
+DOMAIN,tv.apple.com
+DOMAIN,uts-api.itunes.apple.com
+DOMAIN,play-edge.itunes.apple.com
+DOMAIN,np-edge.itunes.apple.com
+DOMAIN,hls-amt.itunes.apple.com
+DOMAIN,hls-svod.itunes.apple.com
+DOMAIN,apple.news
+DOMAIN,news-client.apple.com
+DOMAIN,news-edge.apple.com
+DOMAIN,news-events.apple.com
+DOMAIN,news-assets.apple.com
+
+# TestFlight & iCloud Private Relay
+DOMAIN,testflight.apple.com
+DOMAIN,beta.apple.com
+DOMAIN-WILDCARD,mask*.icloud.com
+DOMAIN-WILDCARD,*mask*.apple-dns.net
+
+# Account Auth & App Store Billing/Search APIs (lightweight, IP consistency)
+DOMAIN,appleid.apple.com
+DOMAIN,appleid.cdn-apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,gsa.apple.com
+DOMAIN,buy.itunes.apple.com
+DOMAIN-WILDCARD,p*-buy.itunes.apple.com
+DOMAIN,inappcheck.itunes.apple.com
+DOMAIN,bag.itunes.apple.com
+DOMAIN,apps.apple.com
+DOMAIN,amp-api.apps.apple.com
+DOMAIN,amp-api-edge.apps.apple.com
+DOMAIN,amp-api-search-edge.apps.apple.com
+DOMAIN,amp-api-updates.apps.apple.com
