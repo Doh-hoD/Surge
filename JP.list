@@ -91,14 +91,6 @@ USER-AGENT,Niconico*
 # 集英社
 DOMAIN-SUFFIX,shueisha.co.jp
 
-# PikPak
-DOMAIN-SUFFIX,mypikpak.com
-DOMAIN-SUFFIX,mypikpak.net
-DOMAIN-SUFFIX,pikpakdrive.com
-DOMAIN-SUFFIX,pikpak.me
-DOMAIN-SUFFIX,pikpak.com
-DOMAIN-KEYWORD,mypikpak
-
 DOMAIN-SUFFIX,rakuten.co.jp
 
 DOMAIN-SUFFIX,mgstage.com
