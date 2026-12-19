@@ -1,41 +1,41 @@
-# Apple Intelligence / Siri / Spotlight
-DOMAIN,apple-relay.apple.com
+# Apple
+# === Core Apple, Brand TLD, App Store & CDN ===
+DOMAIN-SUFFIX,apple
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,itunes.com
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple-mapkit.com
+
+# === iCloud & CloudKit ===
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud-sandbox.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple-livephotoskit.com
+DOMAIN-SUFFIX,apzones.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mac.com
+
+# === Media, Productivity, Ecosystem & Dev ===
+DOMAIN-SUFFIX,apple.news
+DOMAIN-SUFFIX,applemusic.com
+DOMAIN-SUFFIX,applepodcasts.com
+DOMAIN-SUFFIX,shazam.com
+DOMAIN-SUFFIX,beatsbydre.com
+DOMAIN-SUFFIX,iwork.com
+DOMAIN-SUFFIX,swift.org
+DOMAIN-SUFFIX,webkit.org
+
+# === Apple Intelligence & Private Relay Partner Relays ===
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,cp4.cloudflare.com
-DOMAIN,guzzoni.apple.com
-DOMAIN-SUFFIX,smoot.apple.com
 
-# Apple TV+ & Apple News+
-DOMAIN,tv.apple.com
-DOMAIN,uts-api.itunes.apple.com
-DOMAIN,play-edge.itunes.apple.com
-DOMAIN,np-edge.itunes.apple.com
-DOMAIN,hls-amt.itunes.apple.com
-DOMAIN,hls-svod.itunes.apple.com
-DOMAIN,apple.news
-DOMAIN,news-client.apple.com
-DOMAIN,news-edge.apple.com
-DOMAIN,news-events.apple.com
-DOMAIN,news-assets.apple.com
-
-# TestFlight & iCloud Private Relay
-DOMAIN,testflight.apple.com
-DOMAIN,beta.apple.com
-DOMAIN-WILDCARD,mask*.icloud.com
-DOMAIN-WILDCARD,*mask*.apple-dns.net
-
-# Account Auth & App Store Billing/Search APIs (lightweight, IP consistency)
-DOMAIN,appleid.apple.com
-DOMAIN,appleid.cdn-apple.com
-DOMAIN,idmsa.apple.com
-DOMAIN,gsa.apple.com
-DOMAIN,buy.itunes.apple.com
-DOMAIN-WILDCARD,p*-buy.itunes.apple.com
-DOMAIN,inappcheck.itunes.apple.com
-DOMAIN,bag.itunes.apple.com
-DOMAIN,apps.apple.com
-DOMAIN,amp-api.apps.apple.com
-DOMAIN,amp-api-edge.apps.apple.com
-DOMAIN,amp-api-search-edge.apps.apple.com
-DOMAIN,amp-api-updates.apps.apple.com
+# === Official Apple IP Block & ASN (17.0.0.0/8 covers AS6185; AS714 covers 40 non-17.x prefixes) ===
+IP-CIDR,17.0.0.0/8,no-resolve
+IP-ASN,714,no-resolve
