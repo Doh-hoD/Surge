@@ -1,0 +1,75 @@
+# Netflix
+
+# === Core Streaming, API, Open Connect CDN, Games CDN, Artwork & Speedtest ===
+DOMAIN-SUFFIX,netflix.com
+DOMAIN-SUFFIX,netflix.net
+DOMAIN-SUFFIX,nflxvideo.net
+DOMAIN-SUFFIX,nflxso.net
+DOMAIN-SUFFIX,nflxgames.net
+DOMAIN-SUFFIX,nflximg.com
+DOMAIN-SUFFIX,nflximg.net
+DOMAIN-SUFFIX,nflxext.com
+DOMAIN-SUFFIX,nflxsearch.net
+DOMAIN-SUFFIX,fast.com
+
+# === DNS / Geo-Location Verification (r1~r6.ns.netflix.net verified; 0 is NXDOMAIN) ===
+DOMAIN-SUFFIX,netflixdnstest1.com
+DOMAIN-SUFFIX,netflixdnstest2.com
+DOMAIN-SUFFIX,netflixdnstest3.com
+DOMAIN-SUFFIX,netflixdnstest4.com
+DOMAIN-SUFFIX,netflixdnstest5.com
+DOMAIN-SUFFIX,netflixdnstest6.com
+DOMAIN-SUFFIX,netflixdnstest7.com
+DOMAIN-SUFFIX,netflixdnstest8.com
+DOMAIN-SUFFIX,netflixdnstest9.com
+DOMAIN-SUFFIX,netflixdnstest10.com
+
+# === Official Regional & TLD Redirect Domains ===
+DOMAIN-SUFFIX,netflix.ca
+DOMAIN-SUFFIX,netflix.com.au
+DOMAIN-SUFFIX,netflix.co.uk
+DOMAIN-SUFFIX,netflix.jp
+DOMAIN-SUFFIX,netflix.co.jp
+DOMAIN-SUFFIX,netflix.de
+DOMAIN-SUFFIX,netflix.fr
+DOMAIN-SUFFIX,netflix.kr
+DOMAIN-SUFFIX,netflix.es
+DOMAIN-SUFFIX,netflix.it
+DOMAIN-SUFFIX,netflix.nl
+DOMAIN-SUFFIX,netflix.in
+DOMAIN-SUFFIX,netflix.mx
+DOMAIN-SUFFIX,netflix.com.br
+DOMAIN-SUFFIX,netflix.com.tw
+DOMAIN-SUFFIX,netflix.com.hk
+DOMAIN-SUFFIX,netflix.com.sg
+DOMAIN-SUFFIX,netflix.tv
+DOMAIN-SUFFIX,netflix.org
+DOMAIN-SUFFIX,netflix.io
+
+# === Official Ecosystem, Sub-Brands, Ad Platform & Short Links ===
+DOMAIN-SUFFIX,tudum.com
+DOMAIN-SUFFIX,nflx.it
+DOMAIN-SUFFIX,nflx.io
+DOMAIN-SUFFIX,nflxlive.net
+DOMAIN-SUFFIX,netflixads.com
+DOMAIN-SUFFIX,netflix.shop
+DOMAIN-SUFFIX,netflixgames.com
+DOMAIN-SUFFIX,netflixhouse.com
+DOMAIN-SUFFIX,netflixstudios.com
+DOMAIN-SUFFIX,netflixanimation.com
+DOMAIN-SUFFIX,netflixinvestor.com
+DOMAIN-SUFFIX,netflixtechblog.com
+DOMAIN-SUFFIX,netflixisajoke.com
+DOMAIN-SUFFIX,netflixqueue.com
+DOMAIN-SUFFIX,netflixpartners.com
+DOMAIN-SUFFIX,dvd.com
+
+# === Official Netflix ASNs (ARIN SS-144 / NETFL-13 / NETFL-31 Complete Set; Zero AWS Over-Matching) ===
+# AS2906   - Netflix Streaming Services Inc. (Open Connect CDN & Netflix Gaming 9.187.0.0/16, 9.188.0.0/16)
+# AS40027  - Netflix Streaming Services Inc. (Anycast Edge / www.netflix.com / assets.nflxext.com)
+# AS55095  - Netflix Inc. (AS-NFLXCORP Corporate & Backend Infra)
+# AS394406 - Netflix, Inc. (NETFL-31, registered owner entity of 207.45.72.0/22 Anycast block)
+IP-ASN,2906,no-resolve
+IP-ASN,40027,no-resolve
+IP-ASN,55095,no-resolve
+IP-ASN,394406,no-resolve
