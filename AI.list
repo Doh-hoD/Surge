@@ -12,8 +12,14 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claude.dev
 DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudeacademy.com
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudepages.dev
 
 # === Google AI / Gemini / NotebookLM / Antigravity / Cloud Code ===
 DOMAIN-SUFFIX,g.ai
@@ -43,6 +49,9 @@ DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+# Vertex AI API (global + all regional endpoints e.g. us-central1-aiplatform.googleapis.com)
+DOMAIN-KEYWORD,aiplatform.googleapis.com
+DOMAIN-SUFFIX,ml.googleapis.com
 # Effective when www.google.com is included in [MITM] hostname
 URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+
 
@@ -75,6 +84,7 @@ DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,clipdrop.co
 DOMAIN-SUFFIX,flowdown-model.vercel.app
 
-# === Official AI ASNs ===
-# Anthropic, PBC (160.79.104.0/23)
+# === Official AI ASNs & IPs ===
+# Anthropic, PBC (Inbound: 160.79.104.0/23 & 2607:6bc0::/48 via AS399358; 153.61.224.0/22 via GCP BYOIP)
 IP-ASN,399358,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
